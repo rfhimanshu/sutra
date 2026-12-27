@@ -1,0 +1,99 @@
+{
+  "lesson_id": "ps_portrait_001",
+  "application": "Adobe Photoshop",
+  "title": {
+    "en": "Portrait Blemish Removal",
+    "hi": "पोर्ट्रेट से दाग हटाना (Blemish Removal)"
+  },
+  "goal": {
+    "en": "Remove a facial blemish cleanly using the Healing Brush without flattening skin texture.",
+    "hi": "Healing Brush का उपयोग करके त्वचा की बनावट बनाए रखते हुए चेहरे का दाग साफ़ करें।"
+  },
+  "version": 1,
+  "steps": [
+    {
+      "id": "ps_portrait_001_s1",
+      "step_order": 1,
+      "skill_id": "select_tool",
+      "instruction": {
+        "en": "Select the Healing Brush tool (shortcut: J) from the left toolbar.",
+        "hi": "बाईं टूलबार से Healing Brush टूल (शॉर्टकट: J) चुनें।"
+      },
+      "expected_action": "select Healing Brush",
+      "success_signal": "Healing Brush is selected",
+      "evaluation_rules": {
+        "required_keywords": ["healing brush", "spot healing"],
+        "known_mistakes": [
+          {
+            "observed_keywords": ["clone stamp"],
+            "reason": {
+              "en": "Clone Stamp copies raw pixels verbatim including lighting mismatches. Healing Brush blends texture with the surrounding skin tone for natural retouching.",
+              "hi": "Clone Stamp सीधे पिक्सल कॉपी करता है जिससे रोशनी और रंग अलग दिख सकते हैं। Healing Brush आसपास की त्वचा के रंग और बनावट से प्राकृतिक रूप से मिला देता है।"
+            },
+            "adapted_hint": {
+              "en": "Press J on your keyboard (or click the Band-Aid icon in the left toolbar) instead of the rubber stamp icon (S).",
+              "hi": "रबर स्टैम्प आइकन (S) के बजाय अपने कीबोर्ड पर J दबाएँ (या बाईं टूलबार में बैंड-एड आइकन पर क्लिक करें)।"
+            },
+            "highlight": {"x": 0.01, "y": 0.25, "w": 0.035, "h": 0.06, "label": "Healing Brush (J)"}
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps_portrait_001_s2",
+      "step_order": 2,
+      "skill_id": "set_brush_size",
+      "instruction": {
+        "en": "Set the brush size just slightly larger than the blemish using [ and ] keys, with Hardness around 20-40%.",
+        "hi": "[ और ] कुंजियों से ब्रश का आकार दाग से थोड़ा बड़ा रखें और Hardness लगभग 20-40% सेट करें।"
+      },
+      "expected_action": "set brush size near blemish size",
+      "success_signal": "brush size is appropriate",
+      "evaluation_rules": {
+        "required_keywords": ["brush size", "appropriate", "hardness", "bracket"],
+        "known_mistakes": [
+          {
+            "observed_keywords": ["too large", "huge brush", "hardness 100"],
+            "reason": {
+              "en": "A huge or 100%-hard brush pulls surrounding details and leaves a visible circular edge.",
+              "hi": "बहुत बड़ा या 100% हार्ड ब्रश आसपास की त्वचा को खींच लाता है और गोल निशान छोड़ देता है।"
+            },
+            "adapted_hint": {
+              "en": "Tap [ several times until the cursor ring just covers the blemish, then open the Options bar brush dropdown and lower Hardness to ~30%.",
+              "hi": "[ कुंजी दबाएँ ताकि ब्रश रिंग दाग को थोड़ा-सा ढँके, फिर ऊपर Options बार से Hardness को लगभग 30% करें।"
+            },
+            "highlight": {"x": 0.08, "y": 0.04, "w": 0.14, "h": 0.05, "label": "Brush Size / Hardness"}
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps_portrait_001_s3",
+      "step_order": 3,
+      "skill_id": "retouch",
+      "instruction": {
+        "en": "Alt-click a clean nearby skin area to sample (or use Spot Healing directly), then dab gently over the blemish.",
+        "hi": "साफ़ पास की त्वचा से सैंपल लेने के लिए Alt-क्लिक करें (या सीधे Spot Healing से), फिर दाग पर हल्के से क्लिक करें।"
+      },
+      "expected_action": "apply Healing Brush to blemish",
+      "success_signal": "blemish reduced without obvious unwanted artifact",
+      "evaluation_rules": {
+        "required_keywords": ["blemish reduced", "removed", "clean", "natural", "applied healing"],
+        "known_mistakes": [
+          {
+            "observed_keywords": ["no sample", "alt-click missing", "smudged", "artifact"],
+            "reason": {
+              "en": "Dragging long strokes or skipping Alt-click creates blurry smudges or repeated texture.",
+              "hi": "लंबा स्ट्रोक खींचने या Alt-क्लिक न करने से धुँधलापन या दोहराया हुआ टेक्सचर आ जाता है।"
+            },
+            "adapted_hint": {
+              "en": "Press Ctrl+Z to undo, hold Alt and click clean skin right beside the blemish, then single-click directly on the blemish.",
+              "hi": "Ctrl+Z से पूर्ववत करें, दाग के ठीक पास की साफ़ त्वचा पर Alt-क्लिक करें, फिर दाग पर केवल एक बार क्लिक करें।"
+            },
+            "highlight": {"x": 0.35, "y": 0.25, "w": 0.30, "h": 0.40, "label": "Sample & Dab"}
+          }
+        ]
+      }
+    }
+  ]
+}
